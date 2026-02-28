@@ -1,0 +1,10 @@
+import random
+text = "hello welcome to my text generator project"
+words=text.split()
+def text_genenrator(n):
+  result = []
+for i in range(n):
+    result.append(random.choice(words))
+result " ".join(result)
+
+print(text_generator(10))
